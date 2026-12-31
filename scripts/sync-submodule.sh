@@ -15,7 +15,7 @@ while true; do
     sleep 60
     
     git fetch origin 2>/dev/null
-    git submodule update --remote --init 2>/dev/null
+    git submodule update --remote --init content/posts 2>/dev/null
     cd "$BLOG_DIR"
     git add content/posts
     if git commit -m "Update posts submodule: $(date '+%Y-%m-%d %H:%M:%S')" 2>/dev/null; then
